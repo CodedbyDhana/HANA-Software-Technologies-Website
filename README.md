@@ -1,2 +1,11 @@
-# HANA-Software-Technologies-Website
-Official website for HANA Software Technologies, showcasing our digital solutions, services, projects, and contact information.
+# HANA Software Technologies
+Open index.html in Chrome, Edge or Firefox. No npm install or build command is required. All assets are local.
+For VS Code, open this folder, then open index.html with Live Server (optional).
+The site contains the three-scroll hero, Product Studio, Expertise, How We Work, Mission, Our Work, Industries, interactive ID card CTA and spotlight footer. Mouse hover works on desktop; selected story, process and portfolio animations run in view on mobile where appropriate. Products and Expertise remain static on mobile. The sample product/service screens are design concepts, not connected live products.
+The floating WhatsApp icon, Let’s talk, project CTA and footer contact links open a WhatsApp chat with +91 9080704441 using a prefilled message; the visitor chooses whether to send it. Confirm that the number is active on WhatsApp before public release. Link live products when URLs are confirmed. This is a standalone front-end website, not the HANA MySite ERP/APK or backend.
+
+Final layout refinement: desktop content sections use compact spacing intended for approximately 800px per section (except Our Work); the hero keeps its three scroll scenes. Mobile grids can extend vertically. Expertise previews slide up from behind the selected card and back down, without occupying layout space or covering that card. The footer's bronze spotlight retains a soft reflection at the last cursor exit point.
+
+Mobile layout (up to 760px): compact hero panel with autoplay (no automatic page scrolling), horizontally arranged product cards, two-column service/portfolio/industry grids, compact vertical process, mission grid and CTA. Hero play/pause/replay and dot controls are available; reduced-motion users get manual scene controls. Mobile Products and Expertise cards are static: no automatic activation, hover, tap preview or modal. Product or service detail pages can be added later. Expertise has eight services including WhatsApp & Instagram Automation and Custom AI Development, with supplied images on desktop hover. Desktop Expertise uses four columns on larger screens and adapts at smaller widths.
+
+Refinement: service icons spin once by 360 degrees when previews open; the WhatsApp widget has a soft two-ring ripple; Products, Services and Connect align in one mobile footer row.
